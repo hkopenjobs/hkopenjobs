@@ -5,6 +5,8 @@ An open job board for developers in Hong Kong
 
 Simply [create a GitHub issue](https://github.com/hkopenjobs/hkopenjobs/issues/new)
 
+You can also [search and filter the jobs from this repository on openings.dev](https://openings.dev/communities/hkopenjobs/hkopenjobs). Each result links back to the original issue for current details and application instructions.
+
 ### What is the format of the job post?
 
 Every job post **MUST strictly** follow below format:
